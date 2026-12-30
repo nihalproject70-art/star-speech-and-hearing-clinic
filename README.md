@@ -1,16 +1,56 @@
-# React + Vite
+# Star Speech & Hearing Clinic
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+> A responsive website for a speech and hearing clinic, built as a client project with React and Tailwind CSS.
 
-Currently, two official plugins are available:
+## ✨ Highlights
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Mobile-friendly, responsive design
+- Reusable React components
+- Basic search engine optimization (SEO)
+- Hosted on Vercel with a custom domain
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Layer | Technologies |
+|---|---|
+| Frontend | React.js |
+| Styling | Tailwind CSS |
+| Hosting | Vercel |
+| Domain | Custom domain |
 
-## Expanding the Oxlint configuration
+## 🚀 Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+git clone https://github.com/nihalproject70-art/<repository-name>.git
+cd <repository-name>
+npm install
+npm run dev
+```
+
+If the project was created with Create React App, use `npm start` instead of `npm run dev`.
+
+## 🔍 SEO Checklist
+
+- [ ] Unique page title and meta description
+- [ ] One clear `h1` per page
+- [ ] Descriptive `alt` text for images
+- [ ] Open Graph tags for link previews
+- [ ] `robots.txt` and `sitemap.xml` in the `public` folder
+- [ ] Clinic name, address and phone number shown consistently
+- [ ] Site submitted to Google Search Console
+
+## 🌐 Deployment and Domain
+
+1. Push the code to GitHub and import the repository into Vercel.
+2. Deploy the project.
+3. In Vercel, open **Settings → Domains** and add the domain.
+4. At the domain provider, add the DNS records that Vercel shows.
+
+## 👨‍💻 Developer
+
+**Niyal Ahmed N**
+GitHub: [@nihalproject70-art](https://github.com/nihalproject70-art)
+
+## 📄 License
+
+Developed for a client. Usage and ownership follow the project agreement.
